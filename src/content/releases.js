@@ -1,7 +1,15 @@
 /** Chudy Almeida catalogue, newest first. Exact release dates are used only when a platform documents them. */
 export const soloReleases = [
   {
-    id: 'unshakable', title: 'Unshakable', kind: 'EP', year: 2026, sortDate: '2026-07-04', trackCount: 5, featured: true,
+    id: 'vaquinha-vaquinha', title: 'Vaquinha Vaquinha', kind: 'Single', year: 2026, sortDate: '2026-11-27', trackCount: 1, featured: true,
+    summary: 'A feel-good single built around joy, positive energy and movement.', tracks: ['Vaquinha Vaquinha'], verified: true, videoId: 'i8Em3CtIYQA',
+    links: [
+      { platform: 'Spotify', url: 'https://open.spotify.com/album/1fY7l6D0XAcbEMaR9e22QU', verified: true },
+      { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=i8Em3CtIYQA', verified: true },
+    ], note: null,
+  },
+  {
+    id: 'unshakable', title: 'Unshakable', kind: 'EP', year: 2026, sortDate: '2026-07-04', trackCount: 5, featured: false,
     summary: 'A five-song EP shaped around strength, intimacy and forward motion.',
     tracks: ['Matimba', 'Guilty Pleasure', 'Wine Me Slow', 'Soulmate', 'Mama'], verified: true, videoId: 'tzdEEsPFtIA',
     links: [

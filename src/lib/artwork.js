@@ -13,6 +13,7 @@ export const PLACEHOLDER_ART = '/media/placeholder-art.svg';
 // registered here rather than on the release records, so no release ever
 // names a cover file directly and unverified entries keep the pending plate.
 const CLEARED_COVERS = new Map(Object.entries({
+  'vaquinha-vaquinha': 'https://i.scdn.co/image/ab67616d0000b27319fbed8a80f621c3d243fed1',
   unshakable: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/5a/62/335a62be-cb25-40d7-e880-932606f6e23b/0.jpg/600x600bb.jpg',
   issues: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/e3/62/b2e3627e-18a6-597d-9bcb-8a71751e61e5/0.jpg/600x600bb.jpg',
   'nobody-do-me-like-you': 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/78/16/0c781601-937f-3c1e-60c1-6e73d0b48f5e/artwork.jpg/600x600bb.jpg',

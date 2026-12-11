@@ -493,7 +493,7 @@ export function ArtistDashboard({ isOpen = false, onCloseToGrid }) {
                   <div className="dash-cell__head">
                     <div className="dash-cell__title-group">
                       <span className="dash-meta">Tracklist &amp; Platforms</span>
-                      <h3 className="dash-cell__title">{latest.title} EP</h3>
+                    <h3 className="dash-cell__title">{latest.title}{latest.kind === 'EP' ? ' EP' : ''}</h3>
                     </div>
                     <Link to={`/catalog/${latest.id}`} className="dash-ext-link">
                       Open release page →

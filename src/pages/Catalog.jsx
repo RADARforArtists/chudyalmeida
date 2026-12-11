@@ -86,7 +86,7 @@ export default function Catalog() {
             )}
             actions={(
               <Link className="btn btn--sm" to={`/catalog/${latest.id}`}>
-                {latest.title} EP <ArrowIcon />
+                {latest.title}{latest.kind === 'EP' ? ' EP' : ''} <ArrowIcon />
               </Link>
             )}
           >

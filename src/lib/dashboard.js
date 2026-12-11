@@ -71,8 +71,8 @@ export function getDashboardData() {
     epSpotify
       ? {
           id: 'unshakable-ep',
-          label: `${latest.title} EP`,
-          subtitle: `${latest.trackCount}-track ${latest.year} EP`,
+          label: `${latest.title}${latest.kind === 'EP' ? ' EP' : ''}`,
+          subtitle: `${latest.trackCount}-track ${latest.year} ${latest.kind}`,
           ...extractSpotifyEmbed(epSpotify, 'dark'),
         }
       : null,

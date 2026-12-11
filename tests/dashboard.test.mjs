@@ -43,13 +43,13 @@ test('YouTube embed & thumbnail helpers validate 11-char IDs strictly', () => {
 
 test('getDashboardData assembles latest release, embeds, press, and social channels cleanly', () => {
   const data = getDashboardData();
-  assert.equal(data.latest.id, 'unshakable');
-  assert.equal(data.latest.tracks.length, 5);
+  assert.equal(data.latest.id, 'vaquinha-vaquinha');
+  assert.equal(data.latest.tracks.length, 1);
   assert.ok(data.recentReleases.length >= 4);
   assert.ok(data.spotifyModes.length >= 2);
   assert.ok(data.spotifyModes.every((m) => m.embedUrl.startsWith('https://open.spotify.com/embed/')));
-  assert.equal(data.officialVideos.length, 4);
-  assert.equal(data.officialVideos[0].id, 'matimba-official');
+  assert.equal(data.officialVideos.length, 5);
+  assert.equal(data.officialVideos[0].id, 'vaquinha-vaquinha-official');
   assert.equal(data.pressHighlights.length, 3);
   assert.equal(data.socialProfiles.length, 6);
 });

@@ -266,7 +266,7 @@ export default function Media() {
                 <div className="video-card__copy">
                   <p className="eyebrow eyebrow--plain">{video.kind} · {video.year}</p>
                   <h3>{video.title}</h3>
-                  {video.currentProject && <span className="badge">Unshakable</span>}
+                  {video.currentProject && <span className="badge">Featured release</span>}
                 </div>
               </article>
             ))}

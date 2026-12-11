@@ -9,12 +9,12 @@ const OG_IMAGE_ALT = 'Chudy Almeida performing live, with blue hair, holding a m
 const pageMeta = {
   '/': {
     title: `${artist.displayName} — Official Artist Portfolio`,
-    description: 'Chudy Almeida is a Mozambican singer and songwriter from Maputo. Singing since the age of seven, she moves across marrabenta, Afrobeat and Amapiano — most recently the 2026 Unshakable EP.',
+    description: 'Chudy Almeida is a Mozambican singer and songwriter from Maputo. Singing since the age of seven, she moves across marrabenta, Afrobeat and Amapiano — most recently the 2026 single Vaquinha Vaquinha.',
     type: 'website',
   },
   '/catalog': {
     title: `Music Catalogue — ${artist.displayName}`,
-    description: `Explore the official catalogue of ${artist.displayName}, including Unshakable, singles and early releases from the public platform catalogue.`,
+    description: `Explore the official catalogue of ${artist.displayName}, including Vaquinha Vaquinha, Unshakable, singles and early releases from the public platform catalogue.`,
     type: 'website',
   },
   '/press': {

@@ -20,6 +20,6 @@ export const homeCopy = {
   mediaLede: 'Official visuals and uploads from Chudy Almeida’s public channel.',
   pressHeading: 'In print',
   pressLede: 'Selected public profiles and coverage.',
-  marqueeItems: ['Chudy Almeida', 'Marrabenta', 'Afrobeat', 'Amapiano', 'Maputo', 'Unshakable'],
+  marqueeItems: ['Chudy Almeida', 'Marrabenta', 'Afrobeat', 'Amapiano', 'Maputo', 'Vaquinha Vaquinha'],
 };
 export default { site, nav, homeCopy };

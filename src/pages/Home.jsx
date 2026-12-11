@@ -693,7 +693,7 @@ export default function Home() {
           </div>
 
           <Link id="hint" ref={hintRef} to={`/catalog/${featured.id}`}>
-            <span>{featured.title.toUpperCase()} EP</span>
+            <span>{featured.title.toUpperCase()}{featured.kind === 'EP' ? ' EP' : ''}</span>
           </Link>
 
           <header className="top">

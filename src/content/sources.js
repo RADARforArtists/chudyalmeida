@@ -7,6 +7,8 @@ export const sources = [
   { id: 'apple', title: 'Chudy Almeida — artist catalogue', publisher: 'Apple Music', date: 'Checked November 2026', status: 'Platform catalogue', url: 'https://music.apple.com/us/artist/chudy-almeida/1582666047', reachable: true },
   { id: 'audiomack', title: 'Chudy Almeida — artist profile', publisher: 'Audiomack', date: 'Checked November 2026', status: 'Artist profile', url: 'https://audiomack.com/chudy-almeida', reachable: true },
   { id: 'audiomack-ep', title: 'Unshakable — Chudy Almeida', publisher: 'Audiomack', date: '4 July 2026', status: 'Release page', url: 'https://audiomack.com/chudy-almeida/album/unshakable', reachable: true },
+  { id: 'vaquinha-spotify', title: 'Vaquinha Vaquinha — Chudy Almeida', publisher: 'Spotify', date: '27 November 2026', status: 'Release page', url: 'https://open.spotify.com/album/1fY7l6D0XAcbEMaR9e22QU', reachable: true },
+  { id: 'vaquinha-youtube', title: 'Vaquinha Vaquinha — Chudy Almeida', publisher: 'YouTube', date: '4 December 2026', status: 'Official video', url: 'https://www.youtube.com/watch?v=i8Em3CtIYQA', reachable: true },
   { id: 'instagram', title: 'Chudy Almeida — public Instagram profile', publisher: 'Instagram', date: 'Checked November 2026', status: 'Official social profile', url: 'https://www.instagram.com/chudyalmeidaa/', reachable: true },
   { id: 'youtube', title: 'chudy Almeida — official YouTube channel', publisher: 'YouTube', date: 'Checked November 2026', status: 'Official channel', url: 'https://www.youtube.com/@chudyalmeida', reachable: true },
 ];

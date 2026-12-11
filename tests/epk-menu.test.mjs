@@ -25,5 +25,6 @@ test('EPK generator writes the public standalone HTML alongside the PDF', () => 
 test('home release hint carries text without the overlapping arrow icon', () => {
   const hint = homePage.match(/<Link id="hint"[\s\S]*?<\/Link>/)?.[0] ?? '';
   assert.match(hint, /featured\.title\.toUpperCase\(\)/);
+  assert.match(hint, /featured\.kind === 'EP'/);
   assert.doesNotMatch(hint, /<ArrowIcon/);
 });

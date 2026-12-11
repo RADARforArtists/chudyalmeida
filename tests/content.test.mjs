@@ -229,6 +229,8 @@ test('the media archive does not mount every player eagerly', () => {
 test('the featured release exists and comes from the solo set', () => {
   const featured = featuredRelease();
   assert.ok(featured, 'a featured release is required');
+  assert.equal(featured.id, 'vaquinha-vaquinha');
+  assert.equal(featured.title, 'Vaquinha Vaquinha');
   assert.equal(featured.verified, true, 'the featured release must be a verified record');
   assert.ok(soloReleases.some((r) => r.id === featured.id));
 });
