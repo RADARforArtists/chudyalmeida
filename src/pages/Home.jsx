@@ -694,7 +694,6 @@ export default function Home() {
 
           <Link id="hint" ref={hintRef} to={`/catalog/${featured.id}`}>
             <span>{featured.title.toUpperCase()} EP</span>
-            <ArrowIcon width="13" height="13" />
           </Link>
 
           <header className="top">

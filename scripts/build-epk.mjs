@@ -176,7 +176,7 @@ journalist or promoter can see exactly what is not yet published.</p>
 </html>`;
 
 await mkdir(resolve(root, 'public/downloads'), { recursive: true });
-await writeFile(resolve(root, 'public/downloads/epk-source.html'), html, 'utf8');
+await writeFile(resolve(root, 'public/downloads/chudy-almeida-epk.html'), html, 'utf8');
 
 // ---- print to PDF -------------------------------------------------------
 

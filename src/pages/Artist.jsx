@@ -5,11 +5,10 @@ import { useRevealOnMount } from '../components/Img.jsx';
 import { PageTitle } from '../components/MotionKit.jsx';
 import { WidgetFrame } from '../components/WidgetFrame.jsx';
 import { Verified } from '../components/ReleaseRow.jsx';
-import { ChevronIcon, DownloadIcon, ExternalIcon, PlatformIcon } from '../components/Icons.jsx';
+import { ChevronIcon, ExternalIcon, PlatformIcon } from '../components/Icons.jsx';
 import { SocialCards } from '../components/SocialCards.jsx';
 import { art } from '../lib/artwork.js';
-
-const EPK_PATH = '/downloads/chudy-almeida-epk.pdf';
+import { EpkMenu } from '../components/EpkMenu.jsx';
 
 export default function Artist() {
   const ref = useRevealOnMount();
@@ -45,9 +44,7 @@ export default function Artist() {
             title={`${artist.displayName} — ${artist.originLine}`}
             panelKey="artist-frame"
             actions={(
-              <a className="btn btn--sm" href={EPK_PATH} download>
-                Download EPK <DownloadIcon />
-              </a>
+              <EpkMenu compact />
             )}
           >
             <div className="wf-split wf-split--portrait">
@@ -122,9 +119,7 @@ export default function Artist() {
                   <a className="btn btn--ghost btn--sm" href="#contact">
                     Management &amp; Enquiries
                   </a>
-                  <a className="btn btn--ghost btn--sm" href={EPK_PATH} target="_blank" rel="noopener noreferrer">
-                    View PDF <ExternalIcon />
-                  </a>
+                  <EpkMenu compact />
                 </div>
               </div>
             </div>
@@ -197,12 +192,7 @@ export default function Artist() {
               </p>
             </div>
             <div className="epk-download__actions">
-              <a className="btn" href={EPK_PATH} download>
-                Download PDF <DownloadIcon />
-              </a>
-              <a className="btn btn--ghost" href={EPK_PATH} target="_blank" rel="noopener noreferrer">
-                View in browser <ExternalIcon />
-              </a>
+              <EpkMenu />
             </div>
           </div>
 

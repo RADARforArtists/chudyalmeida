@@ -33,7 +33,7 @@ The design study is **After-dark Maputo editorial**: near-black surfaces, warm b
 npm ci
 npm test        # content-integrity and geometry suite
 npm run build   # production bundle
-npm run epk     # regenerate the EPK PDF
+npm run epk     # regenerate the standalone EPK HTML and PDF
 npm run dev
 ```
 
